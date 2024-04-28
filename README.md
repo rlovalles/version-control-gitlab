@@ -1,5 +1,7 @@
 # D197 Version Control
+My student ID: 002913438
 
+GitBash Version: 2.43.0.windows.1
 
 
 ## Getting started
