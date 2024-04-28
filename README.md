@@ -4,6 +4,7 @@ My student ID: 002913438
 GitBash Version: 2.43.0.windows.1
 
 
+
 ## Getting started
 
 To make it easy for you to get started with GitLab, here's a list of recommended next steps.
