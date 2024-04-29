@@ -1,0 +1,54 @@
+commit 91b742520a315fdd47eb557911a76a33a7f6adde
+Author: Rebecca Lynn Ovalles <rmcma20@wgu.edu>
+Date:   Sun Apr 28 17:59:57 2024 -0600
+
+    added a retrospective directy with a log txt file inside.
+
+commit 44019a40ea82c416b13382a01858d0bca1461ca7
+Merge: 42213e9 4ce6f8e
+Author: Rebecca Lynn Ovalles <rmcma20@wgu.edu>
+Date:   Sun Apr 28 13:02:07 2024 -0600
+
+    resolved a merge conflict and merged Test on Working.
+
+commit 42213e907f283940611c749771e7448d764f50da
+Author: Rebecca Lynn Ovalles <rmcma20@wgu.edu>
+Date:   Sat Apr 27 20:04:52 2024 -0600
+
+    added the git version 2.43.0.windows.1 to README file on the Working branch.
+
+commit 4ce6f8ebc9ed2126d9dd1cdf4352ec628aa60c95
+Author: Rebecca Lynn Ovalles <rmcma20@wgu.edu>
+Date:   Sat Apr 27 19:48:59 2024 -0600
+
+    added my Student ID to the README.md file.
+
+commit 4367af04c36aa49dbcd50655230e1700be733e6c
+Author: Rebecca Lynn Ovalles <rmcma20@wgu.edu>
+Date:   Sat Apr 27 18:50:54 2024 -0600
+
+    modified a 3rd html document by adding a comment into the document stating commit 3.
+
+commit e2c15c566b6e9aec68c91f59f4eed26b25367c61
+Author: Rebecca Lynn Ovalles <rmcma20@wgu.edu>
+Date:   Sat Apr 27 18:44:36 2024 -0600
+
+    added a comment stating commit number 2 to modify 2nd html file.
+
+commit a794ade1a82fc51ed7c38431a2b39c5f6622d218
+Author: Rebecca Lynn Ovalles <rmcma20@wgu.edu>
+Date:   Sat Apr 27 18:06:04 2024 -0600
+
+    Added a comment saying commit 1 to the about html file.
+
+commit 194e1b48597d51a13e257693e74da80d2882b5c7
+Author: matt.alexander8 <matt@twocom.com>
+Date:   Thu Aug 24 14:47:21 2023 -0400
+
+    Added intial project
+
+commit 959a15aab3bfa9f105acbbf5d66930b053d28249
+Author: Matt Alexander <matt@twocom.com>
+Date:   Thu Aug 24 17:21:16 2023 +0000
+
+    Initial commit

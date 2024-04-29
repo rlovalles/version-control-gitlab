@@ -1,0 +1,11 @@
+Step G: Create a "summary.txt" file in the retrospective directory and include the following:
+1. Summarize how the merge conflict in part E1 was resolved:
+	The Merge conflict in part E1 was resolved by opening the README file and 
+	removing the >>>> and ==== and then saving the file. Afterwards, I went back into GitBash and 
+	staged and commited the file. That fixed the conflict and allowed the merge to be successful.
+
+2. Describe the three changes that you made in part C1:
+	The three changes that I made in part C1 were adding comments in 3 html files: about.html, contact.html,
+	and customers.html. Within each html file I added < ! --- commit # 1 ---- >, < ! ---- commit number 2 --- >, 
+	and < ! --- commit 3 --- > on the 3rd line of each file. I then saved each file, staged, commited, and pushed
+	each modification to GitLab. 
